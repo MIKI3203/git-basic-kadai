@@ -1,0 +1,18 @@
+cd C:\Users\miiic
+mkdir git_challenge
+cd git_challenge
+git init
+git status
+echo "Hello, world!" >> hello_world.txt
+git status
+git add hello_world.txt
+git status
+git commit -m "hello_world.txtを追加"
+echo "こんにちは、世界！" >> hello_world.txt
+git status
+git diff hello_world.txt
+git add hello_world.txt
+git diff --staged
+git commit -m "日本語訳を追記"
+git status
+git log --oneline
